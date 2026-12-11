@@ -1,0 +1,20 @@
+{
+  "name": "cdk_stacksets",
+  "package": "cdk-stacksets",
+  "version": "1.0.0",
+  "title": "مكتبة cdk_stacksets للغة APL",
+  "description": "مكتبة cdk_stacksets للغة APL. كلمات عربية للغة APL تلف حزمة cdk_stacksets.",
+  "entry": "cdk_stacksets_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cdk-stacksets"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cdk_stacksets"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cdk_stacksets"
+}
